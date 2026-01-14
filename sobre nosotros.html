@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Lab - Sobre Nosotros</title>
+
+    <link rel="icon" type="image/png" href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\logo.png"/>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #ffeef7;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ffb8d1, #ff8fb8);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        header img {
+            width: 75px;
+            border-radius: 12px;
+        }
+
+        header h1 {
+            color: #6e0031;
+            font-size: 32px;
+            margin: 0;
+            text-shadow: 0 0 6px #ffd6e8;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 16px;
+            margin: 0;
+        }
+
+        nav ul a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 7px 14px;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav ul a:hover {
+            background: #ffceea;
+            color: #c00862;
+            box-shadow: 0 0 10px #ffd6e8;
+        }
+
+        /* CONTENIDO */
+        .contenido {
+            width: 90%;
+            margin: 25px auto;
+            font-size: 18px;
+            padding-bottom: 40px;
+            text-align: justify;          /* JUSTIFICADO */
+        }
+
+        .contenido img {
+            display: block;
+            margin: 0 auto 20px;
+            width: 330px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+
+        h2, h1 {
+            color: #d45480;
+            text-align: center;           /* TÍTULOS CENTRADOS */
+        }
+
+        /* TARJETA DE UBICACIÓN */
+        .map-card {
+            margin-top: 35px;
+            background: white;
+            width: 85%;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+            transition: 0.3s;
+            border-left: 5px solid #ff6ea8;
+            border-right: 5px solid #ff6ea8;
+            text-align: justify;          /* TEXTOS JUSTIFICADOS */
+        }
+
+        .map-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.20);
+        }
+
+        .map-card h2 {
+            text-align: center;
+        }
+
+        iframe {
+            border-radius: 15px;
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #ff9ac2;
+            color: white;
+            margin-top: 40px;
+            font-weight: bold;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\logo.png" alt="Logo Sweet Lab">
+    <h1>Sweet Lab</h1>
+
+    <nav>
+        <ul>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\index.html">Inicio</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\productos.html">Productos</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\nosotros.html">Nosotros</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\contactos.html">Contacto</a></li>
+            <li><a href="">Sobre nosotros</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\biografia.html">Biografía</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="contenido">
+
+    <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\laboratorio.jpg">
+
+    <p>
+        Sweet Lab es un laboratorio de delicias donde la creatividad y el sabor se encuentran.
+        Nos especializamos en postres artesanales únicos, hechos con amor y los mejores ingredientes.
+        Desde pasteles personalizados hasta dulces innovadores, cada creación es una experiencia que despierta los sentidos.
+        <b>¡Endulzamos tus momentos más especiales!</b>
+    </p>
+
+    <!-- TARJETA DINÁMICA DE UBICACIÓN -->
+    <div class="map-card">
+        <h2>Nuestra Ubicación</h2>
+        <p style="font-size:17px; color:#6e0031; margin-bottom:15px;">
+            Puedes encontrarnos fácilmente aquí. ¡Visítanos cuando quieras! 🍰💗
+        </p>
+
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6327.823842266014!2d-70.33788323662785!3d19.130865370270968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eafd6b2c8afdbbb%3A0x29c5f0079aabdd00!2sPolit%C3%A9cnico%20Reverendo%20Andr%C3%A9s%20Amengual%20(Fe%20y%20Alegr%C3%ADa)!5e0!3m2!1ses-419!2sdo!4v1743767845560!5m2!1ses-419!2sdo">
+        </iframe>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2025 Sweet Lab - Todos los derechos reservados
+</footer>
+
+</body>
+</html>

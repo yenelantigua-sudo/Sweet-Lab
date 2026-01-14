@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Sweet Lab - Nosotros</title>
+    <link rel="icon" type="image/png" href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\logo.png"/>
+
+    <style>
+        :root{
+            --rosa-1: #ff9ecb;
+            --rosa-2: #ff6fb1;
+            --fondo: #fff8fc;
+            --texto: #4a3b35;
+        }
+
+        *{box-sizing: border-box;}
+        body{
+            margin:0;
+            font-family: "Poppins", Arial, sans-serif;
+            background: var(--fondo);
+            color: var(--texto);
+            -webkit-font-smoothing:antialiased;
+        }
+
+        /* Header */
+header {
+            background: linear-gradient(90deg, #ffb8d1, #ff8fb8);
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow:  #c00862;
+        }
+        header .left {
+            display:flex;
+            align-items:center;
+            gap:14px;
+        }
+           header img {
+            width: 80px;
+            border-radius: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+        }
+
+        nav ul a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        nav ul a:hover {
+            background: #ffceea;
+            color: #c00862;
+        }
+
+
+        main{ max-width:1100px; margin:28px auto; padding:0 18px; }
+
+        /* Hero */
+        .hero{
+            display:flex; gap:24px; align-items:center; background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.6));
+            padding:28px; border-radius:16px; box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+            flex-wrap:wrap;
+        }
+        .hero .texto{
+            flex:1 1 360px;
+        }
+        .hero h2{ margin:0 0 8px 0; color:var(--rosa-2); font-size:30px; }
+        .hero p{ margin:0; font-size:16px; line-height:1.6; color:#5d4a45; }
+
+        .hero .foto{
+            width:320px; border-radius:14px; overflow:hidden; flex:0 0 320px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+        .hero .foto img{ width:100%; display:block; }
+
+        /* Secciones */
+        .seccion{
+            margin-top:26px;
+            background:#fff;
+            padding:22px;
+            border-radius:14px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+        }
+        .seccion h3{ margin:0 0 12px 0; color:var(--rosa-2); }
+        .seccion p{ margin:0; font-size:15.5px; line-height:1.7; color:#58463f; text-align:justify; }
+
+        /* Equipo cards */
+        .equipo-grid{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+            gap:18px;
+            margin-top:14px;
+        }
+        .miembro{
+            text-align:center;
+            padding:14px;
+            border-radius:12px;
+            background: linear-gradient(180deg, #fff, #fff7fb);
+            box-shadow: 0 6px 14px rgba(255,150,200,0.06);
+        }
+        .miembro img{
+            width:110px; height:110px; object-fit:cover; border-radius:50%;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+        }
+        .miembro h4{ margin:10px 0 4px 0; font-size:16px; color:#5a3e3b; }
+        .miembro small{ display:block; color:#7a6360; }
+
+        /* Misión/Visión/Valores */
+        .triple{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+            gap:16px;
+            margin-top:14px;
+        }
+        .card{
+            background: linear-gradient(180deg, #fff, #fff6fb);
+            padding:16px; border-radius:12px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.04);
+        }
+        .card h4{ margin:0 0 8px 0; color:var(--rosa-2); }
+        .card p{ margin:0; color:#5b4743; line-height:1.6; }
+
+        /* Galería pequeña */
+        .galeria{
+            display:flex; gap:12px; margin-top:14px; flex-wrap:wrap; justify-content:center;
+        }
+        .galeria img{
+            width:30%; min-width:120px; border-radius:12px; object-fit:cover;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+            transition: transform .25s;
+        }
+        .galeria img:hover{ transform: scale(1.04); }
+
+        footer{
+            margin:30px auto 60px auto; text-align:center; color:white;
+            background: linear-gradient(90deg,var(--rosa-1),var(--rosa-2));
+            padding:12px; border-radius:10px; max-width:1100px;
+            box-shadow: 0 6px 18px rgba(255,100,170,0.06);
+        }
+
+        /* Responsive */
+        @media (max-width:720px){
+            .hero{ padding:18px; }
+            .hero h2{ font-size:24px; }
+            .hero .foto{ width:100%; flex-basis:100%; }
+            .galeria img{ width:48%; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="left">
+        <img class="logo" src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\logo.png" alt="Logo Sweet Lab">
+        <h1>Sweet Lab</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\index.html">Inicio</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\productos.html">Productos</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\nosotros.html">Nosotros</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\contactos.html">Contacto</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\sobre nosotros.html">Sobre nosotros</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\biografia.html">Biografía</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="texto">
+            <h2>Nuestra historia</h2>
+            <p>
+                Sweet Lab nació del sueño de <strong>Yenesis</strong>, una repostera dominicana que estudió técnicas clásicas
+                en Francia y volvió a su tierra para crear una pastelería con alma caribeña. Aquí combinamos precisión,
+                creatividad y sabores locales para crear postres que cuentan historias.
+            </p>
+        </div>
+
+        <div class="foto">
+            <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\reposteria.jpg" alt="Taller Sweet Lab">
+        </div>
+    </section>
+
+    <!-- Equipo -->
+    <section class="seccion" aria-labelledby="equipo-title">
+        <h3 id="equipo-title">Nuestro equipo</h3>
+        <p>Un pequeño equipo apasionado: desde pasteleros hasta atención al cliente. Cada persona trae su talento para ofrecer calidad y calidez en cada pedido.</p>
+
+        <div class="equipo-grid" style="margin-top:14px;">
+            <div class="miembro">
+                <h4>Yenesis</h4>
+                <small>Fundadora / Pastelera jefe</small>
+            </div>
+
+            <div class="miembro">
+                <h4>María</h4>
+                <small>Chef de producción</small>
+            </div>
+
+            <div class="miembro">
+                 <h4>Carlos</h4>
+                <small>Atención al cliente</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Misión / Visión / Valores -->
+    <section class="seccion" style="margin-top:18px;">
+        <h3>Qué nos mueve</h3>
+
+        <div class="triple">
+            <div class="card">
+                <h4>Misión</h4>
+                <p>Crear postres artesanales que fusionen técnicas francesas con sabores dominicanos, ofreciendo experiencias memorables y producto de alta calidad.</p>
+            </div>
+
+            <div class="card">
+                <h4>Visión</h4>
+                <p>Ser reconocidos como un referente local de repostería creativa y de calidad, llevando Sweet Lab a más mesas y celebraciones.</p>
+            </div>
+
+            <div class="card">
+                <h4>Valores</h4>
+                <p>Calidad, creatividad, cariño en la elaboración y respeto por ingredientes locales y prácticas responsables.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería / Momentos -->
+    <section class="seccion" style="margin-top:18px;">
+        <h3>Momentos Sweet Lab</h3>
+        <p>Algunas fotos de nuestro taller y eventos — cada imagen representa un momento de sabor y dedicación.</p>
+
+        <div class="galeria" aria-hidden="false" role="list">
+          
+            <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\otra celebracion.jpg" alt="Foto 1" width="235" height="300">
+            <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\innaguracin.jpg" alt="Foto 2" width="235" height="300">
+        </div>
+    </section>
+</main>
+
+<footer>
+    &copy; 2025 Sweet Lab - Todos los derechos reservados
+</footer>
+
+</body>
+</html>

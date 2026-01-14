@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Lab - Productos</title>
+
+    <link rel="icon" type="image/png" href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\logo.png"/>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #ffeef7;
+            color: #333;
+        }
+
+   header {
+            background: linear-gradient(90deg, #ffb8d1, #ff8fb8);
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: #c00862;
+        }
+       header img {
+            width: 80px;
+            border-radius: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+        }
+
+        nav ul a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        nav ul a:hover {
+            background: #ffceea;
+            color: #c00862;
+        }
+
+
+
+        h2 {
+            text-align: center;
+            margin-top: 20px;
+            color: #d45480;
+            font-size: 28px;
+        }
+
+        /* CONTENEDOR DE PRODUCTOS */
+        .contenedor-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .producto {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .producto:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+        }
+
+        .producto img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ff66a3;
+        }
+
+        button {
+            background: #ff66a3;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            font-size: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: background .2s;
+        }
+
+        button:hover {
+            background: #ff3b85;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #ff9ac2;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\logo.png" alt="logo">
+    <h1>Sweet Lab</h1>
+
+    <nav>
+        <ul>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\index.html">Inicio</a></li>
+            <li><a href="">Productos</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\nosotros.html">Nosotros</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\contactos.html">Contacto</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\sobre nosotros.html">Sobre nosotros</a></li>
+            <li><a href="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\paginas\biografia.html">Biografía</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h2>Nuestros Productos</h2>
+
+<div class="contenedor-productos">
+
+    <!-- TODOS TUS PRODUCTOS EXACTAMENTE COMO LOS ENVIASTE -->
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\pastele de choco.jpg" alt="Pastel delicioso">
+        <h3>Pastel de Chocolate</h3>
+        <p>Esponjoso y con un toque de cacao intenso.</p>
+        <p class="price">$410.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\chiskake de fresa.jpg" alt="Cheesecake">
+        <h3>Cheesecake de Fresa</h3>
+        <p>Cremoso con cobertura de fresas frescas.</p>
+        <p class="price">$360.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\macarros de frambuesa.jpg" alt="Macarons">
+        <h3>Macarons de Frambuesa</h3>
+        <p>Crujientes por fuera y suaves por dentro.</p>
+        <p class="price">$320.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\tarta de manzana.jpg" alt="Tarta de Manzana">
+        <h3>Tarta de Manzana</h3>
+        <p>Masa crujiente con relleno de manzanas caramelizadas.</p>
+        <p class="price">$230.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\eclear de choco.jpg" alt="Éclair">
+        <h3>Éclair de Chocolate</h3>
+        <p>Masa choux rellena de crema y cubierta de chocolate.</p>
+        <p class="price">$675.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Trufas de Chocolate.jpg" alt="Trufas">
+        <h3>Trufas de Chocolate</h3>
+        <p>Pequeñas esferas de chocolate con centro cremoso.</p>
+        <p class="price">$450.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Tiramisú.jpg" alt="Tiramisú">
+        <h3>Tiramisú</h3>
+        <p>Capas de bizcocho empapadas en café y crema mascarpone.</p>
+        <p class="price">$570.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Profiteroles.jpg" alt="Profiteroles">
+        <h3>Profiteroles</h3>
+        <p>Bolitas de masa choux rellenas de crema pastelera.</p>
+        <p class="price">$300.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Flan de Caramelo.jpg" alt="Flan">
+        <h3>Flan de Caramelo</h3>
+        <p>Suave y cremoso con una capa de caramelo líquido.</p>
+        <p class="price">$300.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Pavlova de Frutos Rojos.jpg" alt="Pavlova">
+        <h3>Pavlova de Frutos Rojos</h3>
+        <p>Merengue crujiente con crema y frutas frescas.</p>
+        <p class="price">$700.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Soufflé de Chocolate.jpg" alt="Soufflé">
+        <h3>Soufflé de Chocolate</h3>
+        <p>Postre aireado con corazón de chocolate derretido.</p>
+        <p class="price">$450.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\crean brulee.jpg">
+        <h3>Crème brûlée</h3>
+        <p>Flan de vainilla cubierto con azúcar caramelizada crujiente.</p>
+        <p class="price">$974</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Mont Blanc.jpg">
+        <h3>Mont Blanc</h3>
+        <p>Puré de castañas dulces montado como montaña y decorado con crema batida.</p>
+        <p class="price">$760.00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Tarte au citron.jpg">
+        <h3>Tarte au citron</h3>
+        <p>Tarta de limón con base crujiente y crema ácida dulce.</p>
+        <p class="price">$470.00</p>
+        <button>Comprar</button>
+    </div>
+    
+  <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\pan raro.jpg">
+        <h3>Babka Noisette</h3>
+        <p>Masa suave tipo brioche relleno de crema de avellanas.</p>
+        <p class="price">$750.00</p>
+        <button>Comprar</button>
+    </div>
+
+
+    <div class="producto">
+        <img src="C:\Users\yenes\OneDrive\Escritorio\Yenesis\Proyecto Final\sweet lab\imagenes\Beignets.jpg">
+        <h3>Beignets</h3>
+        <p>Buñuelos fritos espolvoreados con azúcar glas.</p>
+        <p class="price">$570.00</p>
+        <button>Comprar</button>
+        
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 Sweet Lab - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
